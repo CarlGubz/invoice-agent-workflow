@@ -1,0 +1,19 @@
+SALES INVOICE
+Luzon Office Supplies Inc.
+TIN: 123-456-789-000
+Unit 5, Ortigas Center, Pasig City
+
+Invoice No: LOS-2026-1188
+Invoice Date: 2026-12-01
+Due Date: 2026-12-31
+Bill To: Northwind Logistics PH
+PO Number: PO-2026-0101
+
+Description                     Qty   Unit Price      Amount
+A4 Copy Paper (box of 10)        10       1,250.00    12,500.00
+Ballpoint Pens (box of 50)        4         450.00     1,800.00
+Whiteboard Markers (set)          5         340.00     1,700.00
+
+Subtotal: 16,000.00
+VAT (12%): 1,920.00
+TOTAL AMOUNT DUE: PHP 17,920.00

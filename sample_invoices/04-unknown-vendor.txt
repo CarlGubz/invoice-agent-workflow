@@ -1,0 +1,16 @@
+INVOICE
+QuickFix Trading
+TIN: 999-888-777-000
+Somewhere St., Manila
+
+Invoice No: QF-001
+Invoice Date: 2026-12-05
+Due Date: 2026-12-06
+Bill To: Northwind Logistics PH
+
+Description                     Qty   Unit Price      Amount
+Consulting services               1      45,000.00    45,000.00
+
+Subtotal: 45,000.00
+VAT (12%): 5,400.00
+TOTAL AMOUNT DUE: PHP 50,400.00

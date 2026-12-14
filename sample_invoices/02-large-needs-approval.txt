@@ -1,0 +1,18 @@
+SALES INVOICE
+Visayas Freight Services Corp.
+TIN: 234-567-890-000
+Pier 4, North Reclamation Area, Cebu City
+
+Invoice No: VFS-88210
+Invoice Date: 2026-12-03
+Due Date: 2027-01-02
+Bill To: Northwind Logistics PH
+PO Number: PO-2026-0102
+
+Description                     Qty   Unit Price      Amount
+Container trucking Cebu-Manila    6      25,000.00   150,000.00
+Port handling fees                6       3,500.00    21,000.00
+
+Subtotal: 171,000.00
+VAT (12%): 20,520.00
+TOTAL AMOUNT DUE: PHP 191,520.00
